@@ -1,0 +1,16 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #101820;
+    color: white;
+    text-align: center;
+}
+h1 {
+    color: #00ff88;
+}
+.card {
+    background: #1a1f2b;
+    margin: 10px auto;
+    padding: 10px;
+    border-radius: 10px;
+    width: 300px;
+}
